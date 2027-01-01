@@ -17,7 +17,7 @@
     "@types/node": "^26.6.6",
     "astro": "^7.4.13",
     "playwright": "^1.65.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "start-server-and-test": "^3.0.13",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
